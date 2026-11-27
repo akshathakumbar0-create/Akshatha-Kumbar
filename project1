@@ -8,25 +8,16 @@ AeroSense-AI/
 │   └── README.md
 │
 ├── notebooks/
-│   ├── 01_data_exploration.ipynb
-│   ├── 02_data_preprocessing.ipynb
-│   └── 03_anomaly_detection.ipynb
+│   └── 01_data_exploration.ipynb
 │
 ├── src/
-│   ├── data_loader.py
-│   ├── preprocessing.py
-│   ├── anomaly_detection.py
-│   └── visualization.py
+│   └── README.md
 │
 ├── models/
 │   └── README.md
-│
-├── dashboard/
-│   └── app.py
 │
 ├── results/
 │   └── README.md
 │
 └── docs/
-    ├── project_architecture.md
-    └── methodology.md
+    └── project_architecture.md
